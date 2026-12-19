@@ -9,10 +9,7 @@
 
 ## Tech Stack
 
-| Category | Technologies |
-| --- | --- |
-| Languages | TypeScript, C# |
-| Frontend | Vue, React |
-| Backend | .NET Core, .NET Framework |
-| Databases | Oracle, SQL Server, SQLite |
-| Tools | VS Code, Claude Code |
+<picture>
+  <source media="(max-width: 900px)" srcset="./images/tech-stack-mobile.svg">
+  <img src="./images/tech-stack-desktop.svg" width="100%" alt="Languages: TypeScript, C# / Frontend: Vue, React / Backend: .NET Core, .NET Framework / Databases: Oracle, SQL Server, SQLite / Tools: VS Code, Claude Code">
+</picture>
