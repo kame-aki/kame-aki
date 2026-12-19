@@ -1,4 +1,4 @@
-# kame-aki
+![kame-aki](./images/banner.svg)
 
 ## About Me
 
